@@ -249,6 +249,15 @@ Each test gets its own temporary SQLite database, so tests are isolated from eac
 - Metrics and tracing (Prometheus, OpenTelemetry).
 - Scheduled reconciliation job using `VoicePlatformClient.fetch_all_calls()` to backfill missed webhooks.
 
+- Bidirectional audio streaming over WebSocket and WebRTC; evaluate SIP/Twilio integration.
+- Streaming STT, LLM and TTS pipeline; compare with native speech-to-speech models.
+- Voice activity detection, endpointing, barge-in, playback cancellation and backpressure.
+- Concurrent call sessions, reconnect handling, tenant-scoped tool authorization and human-agent handoff.
+- Durable event processing with SQS or Kafka, including replay and dead-letter handling.
+- Recording consent, transcript retention and sensitive-data controls.
+- Integration with the [LLM Gateway](https://github.com/Abhi291712/llm-gateway) for model routing, budgets and tracing.
+- Benchmark response and interruption latency, concurrent calls, task completion and cost per call.
+
 ## Learning guide
 
 New to this kind of backend? [`docs/LEARN.md`](docs/LEARN.md) explains the architecture with a restaurant analogy and traces a request through every file.
